@@ -1,2 +1,2 @@
-eliminar tabla proveedor 
+eliminar tabla cliente 
 
