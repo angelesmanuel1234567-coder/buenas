@@ -1,1 +1,1 @@
-actualizar tabla categoria
+actualizar tabla proveedor
