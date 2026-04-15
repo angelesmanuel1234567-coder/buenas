@@ -1,1 +1,2 @@
-eliminar tabla categoria
+eliminar tabla proveedor 
+
