@@ -1,0 +1,1 @@
+eliminar tabla categoria
